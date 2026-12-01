@@ -57,6 +57,11 @@
     grid-template-columns: 1fr;
   }
 
+  /* ponytail: desktop .grid has margin-right: 30px, which shifts cards off-center on small screens */
+  .grid {
+    margin-right: 0;
+  }
+
   /* Services grid: reset irregular masonry to 2 columns */
   .grid--services {
     grid-template-columns: repeat(2, minmax(0, 1fr));
