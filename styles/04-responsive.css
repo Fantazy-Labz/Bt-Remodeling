@@ -72,6 +72,7 @@
   .service-image {
     grid-column: span 1 !important;
     grid-row: span 1 !important;
+    aspect-ratio: 4 / 3; /* mixed portrait/landscape photos → equal card heights */
   }
 
   .grid--portfolio {
