@@ -79,6 +79,25 @@ const projectsData = [
       { label: "Location", value: "Crossbend, TX" },
       { label: "Services", value: "Framing, Drywall, Finishes" }
     ]
+  },
+  {
+    id: 4,
+    title: "South Dr Tx",
+    description: "Home remodel centered on the kitchen and bathrooms. The kitchen pairs white and navy cabinetry with brass hardware, open wood shelving and a custom range hood. The bathrooms feature marble-look tile, a freestanding tub, a double vanity and glass-enclosed showers.",
+    images: [
+      "assets/recent_projects/south_dr/img1.webp",
+      "assets/recent_projects/south_dr/img2.webp",
+      "assets/recent_projects/south_dr/img3.webp",
+      "assets/recent_projects/south_dr/img4.webp",
+      "assets/recent_projects/south_dr/img5.webp",
+      "assets/recent_projects/south_dr/img6.webp",
+      "assets/recent_projects/south_dr/img7.webp"
+    ],
+    details: [
+      { label: "Project Type", value: "Residential Renovation" },
+      { label: "Location", value: "South Dr, TX" },
+      { label: "Services", value: "Kitchen, Bathrooms, Interior Finishes" }
+    ]
   }
 ];
 
