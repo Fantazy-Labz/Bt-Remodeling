@@ -634,6 +634,11 @@
   font-family: inherit;
 }
 
+/* Odd number of projects: the first one spans the row so no gap is left */
+.project:first-child:nth-last-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .project:hover {
   transform: translateY(-8px);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15);
